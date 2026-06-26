@@ -25,5 +25,9 @@ npm install
 # 本地开发运行
 npm run dev
 
+<img width="746" height="441" alt="image" src="https://github.com/user-attachments/assets/a042b835-8506-4602-bcea-5623d7f6f384" />
+
+<img width="710" height="499" alt="image" src="https://github.com/user-attachments/assets/bd1ca6b4-1968-440e-b8c1-a8c3a300590f" />
+
 # 打包部署
 npm run build
